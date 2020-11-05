@@ -13,6 +13,7 @@ Here are some of the key features.
 - **Error Redesign** : Using [graphics](https://www.figma.com/file/CamSZaWwqWRBMNyiuAh7Xh/Meraki-app-(Source)?node-id=349%3A3039) to showcase errors for users to understand them better
 
 - **Adding input types in chat**:
+
 -- Number
 -- Date
 -- Dropdown
