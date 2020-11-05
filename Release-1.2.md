@@ -2,4 +2,25 @@
 
 Here are some of the key features.
 
-- **Data Entry Prototype** : Connect your Bluetooth keyboard to the phone and learn typing. (Part of the playground)
+- Enable Multiple Pathways & Deeplinks to open specific pathways
+
+- Add an option to choose partner & Deeplinks to install app through partner link
+
+- **Data Entry Prototype** : Connect your Bluetooth keyboard to the phone and learn typing. (Part of the playground) (I have got approved budget to sponsor about 500 bluetooth keyboard for students to learn Data Entry)
+
+- **Saving Code in files & Sharing** : Designs already there in [Figma](https://www.figma.com/file/CamSZaWwqWRBMNyiuAh7Xh/Meraki-app-(Source)?node-id=169%3A517)
+
+- **Error Redesign** : Using [graphics](https://www.figma.com/file/CamSZaWwqWRBMNyiuAh7Xh/Meraki-app-(Source)?node-id=349%3A3039) to showcase errors for users to understand them better
+
+- **Adding input types in chat**:
+-- Number
+-- Date
+-- Dropdown
+-- Number Slider
+
+- Ability to leave a room
+
+- Assessments through Bot?
+
+- Multilingual App Interface
+
