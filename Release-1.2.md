@@ -2,9 +2,7 @@
 
 Here are some of the key features.
 
-- Enable Multiple Pathways & Deeplinks to open specific pathways
-
-- Add an option to choose partner & Deeplinks to install app through partner link
+## Major Features
 
 - **Data Entry Prototype** : Connect your Bluetooth keyboard to the phone and learn typing. (Part of the playground) (I have got approved budget to sponsor about 500 bluetooth keyboard for students to learn Data Entry)
 
@@ -18,9 +16,14 @@ Here are some of the key features.
 -- Dropdown
 -- Number Slider
 
-- Ability to leave a room
+## Minor Features
+- Enable Multiple Pathways & Deeplinks to open specific pathways
 
-- Assessments through Bot?
+- Add an option to choose partner & Deeplinks to install app through partner link
+
+- Ability to leave a room
 
 - Multilingual App Interface
 
+## Questions
+- Assessments through Bot
