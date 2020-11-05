@@ -14,10 +14,10 @@ Here are some of the key features.
 
 - **Adding input types in chat**:
 
--- Number
--- Date
--- Dropdown
--- Number Slider
+  - Number
+  - Date
+  - Dropdown
+  - Number Slider
 
 ## Minor Features
 - Enable Multiple Pathways & Deeplinks to open specific pathways
