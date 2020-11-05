@@ -29,4 +29,4 @@ Here are some of the key features.
 - Multilingual App Interface
 
 ## Questions
-- Assessments through Bot
+- Assessments through the Bot or a Separate Module?
