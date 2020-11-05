@@ -19,6 +19,9 @@ Here are some of the key features.
   - Dropdown
   - Number Slider
 
+- Ability to see list of members in chat and create a separate group with them (Not sure about the priority of this) (edited) 
+
+
 ## Minor Features
 - Enable Multiple Pathways & Deeplinks to open specific pathways
 
