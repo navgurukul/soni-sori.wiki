@@ -1,5 +1,7 @@
 ### Estimated Release Date : 15th December
 
+Project Link : [https://github.com/orgs/navgurukul/projects/2](https://github.com/orgs/navgurukul/projects/2)
+
 Here are some of the key features.
 
 ## Major Features
