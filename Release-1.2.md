@@ -21,6 +21,7 @@ Here are some of the key features.
 
 - Ability to see list of members in chat and create a separate group with them (Not sure about the priority of this) (edited) 
 
+- Course & Pathway Progress (Designs already done)
 
 ## Minor Features
 - Enable Multiple Pathways & Deeplinks to open specific pathways
@@ -30,6 +31,8 @@ Here are some of the key features.
 - Ability to leave a room
 
 - Multilingual App Interface
+
+- Unlock Coursera Subscription
 
 ## Questions
 - Assessments through the Bot or a Separate Module?
