@@ -36,3 +36,5 @@ Here are some of the key features.
 
 ## Questions
 - Assessments through the Bot or a Separate Module?
+
+- Gender Segregation as girls wouldn't be comfortable with boys in the same classes
